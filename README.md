@@ -1,66 +1,80 @@
 <p align="center">
-  <img src="banner.png" alt="Banner" />
+  <img src="banner.png" alt="Mohammad Sohaib - Network and Cybersecurity" />
 </p>
 
-# 👋 Hi, I'm Mohammad Sohaib  
+# 👋 Hi, I'm Mohammad Sohaib
 
-🎓 Cybersecurity & Networking Graduate | First-Class BSc | SOC, Network Security & Digital Forensics 
+🎓 **First-Class BSc (Hons) Network and Cybersecurity Graduate**
 
----
+I am a Network and Cybersecurity graduate with a strong interest in IT infrastructure, networking and cybersecurity. I enjoy building practical lab environments, troubleshooting systems and documenting what I learn through hands-on projects.
 
-## 🚀 About Me
-- First class Graduate **BSc (Hons) Networks and Cyber Security** Northumbria University.  
-- Strong interest in **ethical hacking, penetration testing, and digital forensics**.  
-- Hands-on experience with **Autopsy, Volatility, Kali Linux, Wireshark**, and more.  
-- Building projects and sharing notes to **document my learning journey**.  
+My recent work includes building a complete virtual enterprise IT environment using Windows Server, Active Directory, Group Policy, pfSense and Windows 11.
 
 ---
 
-## 🛠️ Skills & Tools
-- **Operating Systems**: Windows, Linux (Ubuntu, Kali)  
-- **Networking & Infrastructure**: TCP/IP, DNS, DHCP, Routing, Switching, Network Troubleshooting, Network Segmentation, Firewalls
-- **Systems & Operating Systems**: Linux (Kali, Ubuntu CLI), Windows Server, Active Directory (GPOs, Access Control), VirtualBox, VMware
-- **Cybersecurity & Tools**: Nmap, Burp Suite, Wireshark, Snort (IDS/IPS), Volatility 3, FTK Imager, Endpoint Security Concepts
-- **Security Monitoring & Analysis**: Log Analysis, Sysmon, Windows Event Viewer, Google Chronicle (Foundational SIEM Knowledge)
-- **Programming & Automation**: Python (Automation, Data Analysis), PowerShell (Basic System Administration), Bash/Shell Scripting
+## 🛠️ Technical Skills
+
+- **Infrastructure & Systems:** Windows Server 2022, Active Directory, Group Policy, DNS, DHCP, File Services, Backup & Recovery
+- **Networking:** TCP/IP, Cisco Packet Tracer, Wireshark, pfSense
+- **Cybersecurity:** Network Security, Kali Linux, Burp Suite
+- **Digital Forensics:** Autopsy, Volatility 3
+- **Virtualisation:** Oracle VirtualBox
+- **Programming & Administration:** Python, Bash, PowerShell
+- **Tools:** Git, GitHub
+- **Operating Systems:** Windows 11, Windows Server, Linux (Ubuntu, Kali)
 
 ---
 
-## 📂 Projects
-- 🧠 [AutoML Anomaly Detection IDS](https://github.com/M-Sohaib-cyber/automl-anomaly-detection-ids)  
-  Designed a fully automated feature-centric AutoML pipeline for network anomaly detection, leveraging UNSW-NB15 with advanced feature engineering, representation learning, and model optimisation.
-  
-- 🔎 [Digital Forensics Case Study: Jim Cloudy](https://github.com/M-Sohaib-cyber/jim-cloudy-forensics)  
-  *Analyzed memory and disk evidence using Autopsy and Volatility 3.*  
+## 🚀 Featured Projects
 
-- 📘 [Networking Configuration](https://github.com/M-Sohaib-cyber/Networking-Configuration)  
-  *Custom Cisco CLI commands, CCNA references, and hands-on labs.*
+### ⭐ Enterprise IT Lab
 
-- 🌦️ [MCP Weather Bot](https://github.com/M-Sohaib-cyber/mcp-weather-bot)  
-  *A Node.js API that fetches live weather data with current conditions and a 3-day forecast. Uses Express, dotenv, and WeatherAPI.*
+A complete virtual enterprise environment designed and built from the ground up to practise real-world IT infrastructure, administration and troubleshooting.
 
-- 🛡️ [Ethical Hacking Labs](https://github.com/M-Sohaib-cyber/Ethical-Hacking-Labs)  
-  *A growing collection of small security tools for penetration testing practice, including a Python Port Scanner and more to come.*   
+**Technologies:** Windows Server 2022, Active Directory, DNS, DHCP, Group Policy, pfSense, Windows 11, File Services, Windows Server Backup and VirtualBox.
+
+**Highlights:**
+- Built a `corp.internal` Active Directory domain with structured users, groups and OUs
+- Implemented AGDLP-based access control and departmental file shares
+- Configured and tested Group Policy, drive mappings and workstation security
+- Used pfSense for network segmentation, routing and firewall control
+- Implemented scheduled server backups and successfully tested file recovery
+- Documented the complete environment as a reproducible Build From Zero lab
+
+🔗 [View Enterprise IT Lab](https://github.com/M-Sohaib-cyber/Enterprise-IT-Lab)
+
+### 🛡️ AutoML Anomaly Detection IDS
+
+A cybersecurity project exploring machine-learning-based network anomaly detection and automated model selection.
+
+🔗 [View AutoML Anomaly Detection IDS](https://github.com/M-Sohaib-cyber/AutoML-anomaly-detection-ids)
+
+### 🔎 Digital Forensics Case Study — Jim Cloudy
+
+A digital forensics investigation analysing memory and disk evidence using tools including Autopsy and Volatility 3.
+
+🔗 [View Digital Forensics Case Study](https://github.com/M-Sohaib-cyber/jim-cloudy-forensics)
+
+### 🌐 Networking Configuration
+
+Networking notes, Cisco configuration examples and practical labs developed while building my networking knowledge.
+
+🔗 [View Networking Configuration](https://github.com/M-Sohaib-cyber/Networking-Configuration)
 
 ---
 
-## 🎓 Certifications (in progress)
-- Google Cybersecurity Professional Certificate  
-- CompTIA Security+  
-- eJPT (future goal)
+## 🎓 Certifications
+
+- **Google Cybersecurity Professional Certificate** — Google / Coursera
+- **Google Data Analytics Professional Certificate** — Google / Coursera
 
 ---
 
-## 📊 GitHub Stats
-![Sohaib's GitHub stats](https://github-readme-stats.vercel.app/api?username=M-Sohaib-cyber&show_icons=true&theme=tokyonight)  
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=M-Sohaib-cyber&layout=compact&theme=tokyonight)  
+## 📫 Contact
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mohammad%20Sohaib-blue?logo=linkedin)](https://www.linkedin.com/in/mohammad-sohaib-939a2a1ab/)
+[![GitHub](https://img.shields.io/badge/GitHub-M--Sohaib--cyber-black?logo=github)](https://github.com/M-Sohaib-cyber)
 
 ---
 
-## 📫 Contact Me
-[![Email](https://img.shields.io/badge/Email-sohaib.cybersec%40gmail.com-red?logo=gmail)](mailto:msk.tech43@gmail.com)  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mohammad%20Sohaib-blue?logo=linkedin)](https://www.linkedin.com/in/mohammad-sohaib-939a2a1ab/)  
-[![GitHub](https://img.shields.io/badge/GitHub-M--Sohaib--cyber-black?logo=github)](https://github.com/M-Sohaib-cyber)  
----
-
-⭐ *Thanks for visiting my profile! Feel free to check out my projects and connect with me.*  
+Thanks for visiting my profile. Feel free to explore my projects and connect with me on LinkedIn.
