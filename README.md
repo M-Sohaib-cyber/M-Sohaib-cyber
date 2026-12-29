@@ -22,6 +22,9 @@ My recent work includes building a complete virtual enterprise IT environment us
 - **Programming & Administration:** Python, Bash, PowerShell
 - **Tools:** Git, GitHub
 - **Operating Systems:** Windows 11, Windows Server, Linux (Ubuntu, Kali)
+- **Cloud & Microsoft 365:** Microsoft 365 administration,
+  Microsoft Entra ID, Exchange Online, SharePoint, Teams,
+  licensing, identity management and Microsoft Graph
 
 ---
 
