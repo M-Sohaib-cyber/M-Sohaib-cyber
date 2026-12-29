@@ -61,6 +61,28 @@ Networking notes, Cisco configuration examples and practical labs developed whil
 
 🔗 [View Networking Configuration](https://github.com/M-Sohaib-cyber/Networking-Configuration)
 
+
+### ☁️ Microsoft 365 Learning Lab
+
+A structured, hands-on learning project focused on Microsoft 365
+administration, cloud identity, security and IT service desk troubleshooting.
+
+**Technologies:** Microsoft 365, Microsoft Entra ID, Exchange Online,
+SharePoint, Teams, Intune, Defender, Purview, PowerShell and Microsoft Graph.
+
+**Highlights:**
+
+- Completed all seven Beginner modules.
+- Practised user administration, licensing and administrative roles.
+- Investigated email delivery, service health and access permissions.
+- Explored Conditional Access, device compliance and email security.
+- Documented practical exercises with 74 supporting screenshots.
+- Clearly recorded simulator limitations and troubleshooting findings.
+
+**Status:** In progress — Beginner completed; Intermediate and Advanced planned.
+
+🔗 [View Microsoft 365 Learning Lab](https://github.com/M-Sohaib-cyber/Microsoft-365-Learning-Lab)
+
 ---
 
 ## 🎓 Certifications
